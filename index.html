@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Simple Calculator<3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 style="color: darkgreen; text-align: center;">ONLINE CALCULATOR</h1>
+
+    <div class="calculator-box">
+        <input type="text" id="screen" value="" readonly>
+        
+        <div class="button-area">
+           
+           
+            <button onclick="pressNumber('7')">7</button>
+              <button onclick="pressNumber('8')">8</button>
+              <button onclick="pressNumber('9')">9</button>
+            <button class="orange-btn" onclick="setOperator('/')">/</button>
+            <br>
+           
+            <button onclick="pressNumber('4')">4</button>
+            <button onclick="pressNumber('5')">5</button>
+           
+            <button onclick="pressNumber('6')">6</button>
+          
+            <button class="orange-btn" onclick="setOperator('*')">x</button>
+            <br>
+           
+            <button onclick="pressNumber('1')">1</button>
+            
+                <button onclick="pressNumber('2')">2</button>
+            
+                <button onclick="pressNumber('3')">3</button>
+             <button class="orange-btn" onclick="setOperator('-')">-</button>
+            <br>
+                <button onclick="pressNumber('0')">0</button>
+            
+                <button class="clear-btn" onclick="resetAll()">C</button>
+               <button class="equal-btn" onclick="showResult()">=</button>
+            <button class="orange-btn" onclick="setOperator('+')">+</button>
+       
+        </div>
+    </div>
+
+  <div class="guide">
+           <h3>Instructions:</h3>
+        
+        
+         <p>Type a number, then pick an operator, then type another number and click equals!</p>
+    </div>
+
+    
+    
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
